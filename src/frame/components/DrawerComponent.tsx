@@ -1,3 +1,4 @@
+import { use } from "react";
 import Box from "@mui/material/Box";
 import Drawer from "@mui/material/Drawer";
 import Toolbar from "@mui/material/Toolbar";
@@ -9,12 +10,16 @@ import ListItemIcon from "@mui/material/ListItemIcon";
 import ListItemText from "@mui/material/ListItemText";
 import InboxIcon from "@mui/icons-material/MoveToInbox";
 import MailIcon from "@mui/icons-material/Mail";
+import { ButtonToggleContext } from "../context/ButtonToggleContext";
 
 const drawerWidth = 240;
 export default function ClippedDrawer() {
+  const { isOpenToggle, setOpenToggle } = use(ButtonToggleContext);
   return (
     <Drawer
-      variant="permanent"
+      variant="persistent"
+      open={isOpenToggle}
+      onClose={() => setOpenToggle(false)}
       sx={{
         width: drawerWidth,
         flexShrink: 0,

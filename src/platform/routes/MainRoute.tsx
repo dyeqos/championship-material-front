@@ -1,5 +1,5 @@
 import { createBrowserRouter } from "react-router";
-import { MainLayout } from "@/frames/layouts/MainLayout";
+import { MainLayout } from "@/frame/layouts/MainLayout";
 // import { DashboardLayout } from "@/modules/dashboard/layout/DashboardLayout";
 // import { DashboardPages } from "@/modules/dashboard/pages/DashboardPages";
 // import { ChampionshipLayout } from "@/modules/championship/layouts/ChampionshipLayout";

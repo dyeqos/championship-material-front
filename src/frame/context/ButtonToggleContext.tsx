@@ -7,7 +7,7 @@ interface ButtonToggleContext {
 export const ButtonToggleContext = createContext({} as ButtonToggleContext);
 
 export const ButtonToggleProvider = ({ children }: PropsWithChildren) => {
-  const [toggleButton, setToggleButton] = useState(true);
+  const [toggleButton, setToggleButton] = useState(false);
 
   const setOpenToggle = (isOpen: boolean) => setToggleButton(isOpen);
 
